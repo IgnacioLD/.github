@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/ignacio.tech-000000?style=for-the-badge&logo=hugo&logoColor=white)](https://ignacio.tech)
 [![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=rss&logoColor=white)](https://ignacio.tech/blog/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ignacio-tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ignacio-tech)
 [![Email](https://img.shields.io/badge/hi@ignacio.tech-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hi@ignacio.tech)
 
 </div>
