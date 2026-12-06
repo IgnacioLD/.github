@@ -1,17 +1,38 @@
-# Hi, I'm Ignacio
+<div align="center">
 
-Android engineer in Valencia, Spain. I build things that run **on the device**.
+# Hi, I'm Ignacio 👋
 
-More than five years shipping apps for banks and agencies. In my free time I build my own apps, bring old hardware back to life and help run [Valencia's hackerspace](https://hackvlc.es).
+**Android engineer in Valencia, Spain. I build things that run _on the device_.**
 
-### Projects
+[![Website](https://img.shields.io/badge/ignacio.tech-000000?style=for-the-badge&logo=hugo&logoColor=white)](https://ignacio.tech)
+[![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=rss&logoColor=white)](https://ignacio.tech/blog/)
+[![Hackerspace Valencia](https://img.shields.io/badge/HackVLC-2E7D32?style=for-the-badge&logo=hackaday&logoColor=white)](https://hackvlc.es)
 
-- **[Glosso Studio](https://github.com/IgnacioLD/glosso-studio)** - local-first pronunciation practice that measures how you actually sound.
-- **[TransitOS](https://github.com/IgnacioLD/TransitOS)** - public transport app for Valencia. Fast, calm, private. No ads, no tracking.
-- **[DuoStave](https://github.com/IgnacioLD/duostave)** - two Android tablets, one open book of sheet music. Offline, linked over Bluetooth.
-- **[EdgeMind](https://github.com/IgnacioLD/edgemind)** - on-device voice assistant for Android with Gemma. No cloud, no account, no telemetry.
-- **[r1-bluetooth-audio](https://github.com/IgnacioLD/r1-bluetooth-audio)** - Bluetooth audio for a Rabbit R1 running an Android 13 GSI.
+</div>
 
-Interested in Android, on-device AI, accessibility and embedded systems.
+---
 
-Writing and more projects at **[ignacio.tech](https://ignacio.tech)**.
+📱 More than five years shipping Android apps for banks and agencies.<br>
+🧠 Into on-device AI: models that run on your phone, no cloud, no account.<br>
+🔧 I bring old hardware back to life: bricked e-readers, Rabbit R1s, exercise bikes.<br>
+🏴 I help run [Valencia's hackerspace](https://hackvlc.es).<br>
+♿ I care about accessibility and software that respects its users.
+
+### 🛠️ Tools I use
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin_Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=flat-square&logo=ktor&logoColor=white)
+![TensorFlow Lite](https://img.shields.io/badge/TFLite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![Nix](https://img.shields.io/badge/Nix-5277C3?style=flat-square&logo=nixos&logoColor=white)
+
+<div align="center">
+
+<sub>"Simplicity is prerequisite for reliability." - Edsger Dijkstra</sub>
+
+</div>
